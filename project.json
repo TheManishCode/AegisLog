@@ -1,0 +1,24 @@
+{
+  "title": "AegisLog — Castle Defense",
+  "description": "A Python-based terminal application acting as a mini SIEM and SOAR utility. It performs real-time monitoring of system log files, identifies threats through configurable atomic and correlation rules, and executes automated defensive responses like temporary IP blocking.",
+  "categories": [
+    "secumilate"
+  ],
+  "status": "maintained",
+  "priority": 1,
+  "tags": [
+    "siem-detection",
+    "soar-automation",
+    "log-analysis",
+    "brute-force-protection",
+    "real-time-monitoring"
+  ],
+  "techStack": [
+    "Python 3",
+    "Regex",
+    "Unittest",
+    "Linux Syslog"
+  ],
+  "type": "project",
+  "visibility": true
+}
